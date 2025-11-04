@@ -1,3 +1,4 @@
+/*Changes I addressed: Everything seemed fine with the layout so I didn't change anything (prior to making it responsive)*/
 html {
     scroll-behavior: smooth;
 }
@@ -76,6 +77,17 @@ img {
 b {
     text-shadow: #959595 1px 1px 2px;
 }
+button {
+    background-color: #878787;
+    padding: 5px;
+    color: white;
+    cursor: pointer;
+    border: 1px solid #878787;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: #bbbaba;
+}
 .subheading {
     position: relative;
     opacity: 0;
@@ -107,6 +119,10 @@ b {
     display: flex;
     flex-wrap: wrap;
 }
+#toggle-theme {
+    position: absolute;
+    left: 10px;
+}
 @keyframes slide-in{
     from {left: -4rem; opacity: 0;}
     to {left: 0px; opacity: 1;}
@@ -114,4 +130,31 @@ b {
 @keyframes appear {
     from {opacity: 0;}
     to {opacity: 1;}
+}
+
+@media screen and (max-width: 800px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 3fr 1fr
+    }
+    header {
+        grid-row: 1 / 2;
+    }
+    nav {
+        grid-row: 2 / 3;
+        flex-direction: row; 
+        position: static;
+        margin-bottom: 2rem;
+    }
+    main {
+        grid-column: 1 / -1;
+        grid-row: 3 / 4;
+        padding: 0rem 1rem 0rem 1rem;
+    }
+    footer {
+        grid-row: 4 / 5;
+    }
+    img {
+        width: 200px;
+    }
 }

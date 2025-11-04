@@ -1,0 +1,21 @@
+/*Changes I addressed: I changed the background colors of each section and changed the text to white*/
+header, footer {
+    background-color: #040d5b;
+    color: white;
+}
+aside {
+    background-color: hsl(0, 0%, 22%);
+}
+a {
+    color: white;
+}
+main {
+    background-color: #141414;
+    color: white;
+}
+b {
+    text-shadow: #d4d4d4 1px 1px 2px;
+}
+.tactic {
+    background-color: #040d5b;
+}
