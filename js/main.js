@@ -1,21 +1,15 @@
-let toggleTheme = document.getElementById("toggle-theme");
-toggleTheme.addEventListener("click", () => {
-    if (document.querySelectorAll("link").length == 1){
-        let theme = document.createElement("link");
-        theme.rel = "stylesheet";
-        theme.type = "text/css";
-        theme.href = "css/theme.css";
-        document.head.appendChild(theme);
-    }else {
-        let theme = document.querySelectorAll("link")[1];
-        document.head.removeChild(theme);
-    }
-    
+import initValidation from "./validation.js";
+
+document.addEventListener("DOMContentLoaded", function(event) {    
+   initValidation(); 
 });
-let tactics = document.querySelectorAll(".tactic")
-for (let tactic of tactics){
-    tactic.addEventListener("click", () => {
-        let hiddenText = tactic.querySelector(".hidden-tactic");
-        hiddenText.style.display = (hiddenText.style.display === "none") ? "inline" : "none";
-    });
-}
+
+let formButton = document.getElementById('form-button');
+let form = document.querySelector('form');
+formButton.addEventListener('click', () => {
+    if (form.style.display == "none" || form.style.display == "") {
+        form.style.display = "block";
+    } else {
+        form.style.display = "none";
+    }
+});

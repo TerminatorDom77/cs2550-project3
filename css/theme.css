@@ -1,5 +1,5 @@
 /*Changes I addressed: I changed the background colors of each section and changed the text to white*/
-header, footer {
+header, footer, form {
     background-color: #040d5b;
     color: white;
 }
@@ -15,6 +15,9 @@ main {
 }
 b {
     text-shadow: #d4d4d4 1px 1px 2px;
+}
+input[type="text"], textarea{
+    border: 2px solid gray;
 }
 .tactic {
     background-color: #040d5b;

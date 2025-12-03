@@ -25,6 +25,70 @@
         <section id="home">
             <h2 class="subheading">Home</h2>
             <div class="content">
+                <button id="form-button">Open/close sign up form</button>
+                <div id="submission-message">
+                    <div>Thank you for your submission!</div>
+                    <button>Close</button>
+                </div>
+                <form action="" onsubmit="return false" novalidate>
+                    <fieldset>
+                        <legend>Sign up form</legend>
+                        <div id="form-fields">
+                            <div>
+                                <div>
+                                    <label for="name">Full name: </label>
+                                    <input type="text" id="name", name="name" required>
+                                </div>  
+                                <div>
+                                    <label for="address">Address: </label>
+                                    <input type="text" id="address", name="address" required>
+                                </div>
+                                <div>
+                                    <label for="city">City: </label>
+                                    <input type="text" id="city", name="city" required>
+                                </div>
+                                <div>
+                                    <label for="state">State (abbreviation): </label>
+                                    <input type="text" id="state", name="state" maxlength = "2" required>
+                                </div>
+                                <div>
+                                    <label for="zip">Zip code: </label>
+                                    <input type="text" id="zip", name="zip" required>
+                                </div>
+                            </div>
+                            <div>
+                                <div>
+                                    <label for="cell">Cell phone number: </label>
+                                    <input type="text" id="cell", name="cell" required>
+                                </div> 
+                                <div>
+                                    <label for="email">Email address: </label>
+                                    <input type="text" id="email", name="email" required>
+                                </div>
+                                <div id="findPage">
+                                    <div>How did you find this page?</div>
+                                    <label for="internet">Internet</label>
+                                    <input type="radio" name="findPage" id="internet" value="Internet" required><br>
+                                    <label for="friend">Friend</label>
+                                    <input type="radio" name="findPage" id="friend" value="friend"><br>
+                                    <label for="other-webpage">Other webpage</label>
+                                    <input type="radio" name="findPage" id="other-webpage" value="other-webpage"><br>
+                                    <label for="other">Other</label>
+                                    <input type="radio" name="findPage" id="other" value="other">
+                                </div>
+                                <br>
+                                <div>
+                                    <label for="comments">Comments and other details: </label>
+                                    <textarea name="comments" id="comments"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <input type="submit" value="Submit">
+                        </div>
+                    <div id="form-errors"></div>
+                    </fieldset>
+                </form>
                 <div>Chess is a game of thinking, patience, and problem solving. Its roots date back to 7th century India from an
                     strategy game called chaturanga and evolved into what we know now during the 1500s.
                 </div>
@@ -116,6 +180,7 @@
             <div>
         </section>
     </footer>
-    <script src="js/main.js"></script>
+    <script type="module" src="js/main.js"></script>
+    <script src="js/page.js"></script>
 </body>
 </html>
