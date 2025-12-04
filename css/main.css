@@ -207,3 +207,9 @@ button:hover, input[type="submit"]:hover {
         width: 200px;
     }
 }
+
+@media screen and (max-width: 600px){
+    #form-fields {
+        display: block;
+    }
+}

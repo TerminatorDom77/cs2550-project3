@@ -1,3 +1,4 @@
+//Changes I made since last time: Moving the toggle theme code to page.js and adding the form button code
 import initValidation from "./validation.js";
 
 document.addEventListener("DOMContentLoaded", function(event) {    
